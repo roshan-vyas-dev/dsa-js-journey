@@ -6,7 +6,6 @@ function isAnagram(str1, str2) {
   const freq = {};
 
   for (let i = 0; i < str1.length; i++) {
-    const ch = str1[i];
 
     freq[str1[i]] = (freq[str1[i]] || 0) + 1;
   }
@@ -14,7 +13,6 @@ function isAnagram(str1, str2) {
   const freq2 = {};
 
   for (let i = 0; i < str2.length; i++) {
-    const ch = str2[i];
 
     freq2[str2[i]] = (freq2[str2[i]] || 0) + 1;
   }
